@@ -1,5 +1,7 @@
 # 面试 Demo 集
 
+[![tests](https://github.com/lineezhang/tob-backend-patterns/actions/workflows/tests.yml/badge.svg)](https://github.com/lineezhang/tob-backend-patterns/actions/workflows/tests.yml)
+
 > 这四个 demo 是**重新实现**的通用组件，不是任何公司的业务代码。命名、结构、实现都是新的。
 >
 > 目的只有一个：面试时能打开终端跑一遍，然后指着代码讲清**为什么这么设计、代价是什么**。
