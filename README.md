@@ -197,3 +197,9 @@ dataperm-guard    29 / 29 通过
 - 讲的是**设计判断**，不是"我抄了一段公司代码"。
 
 建议做法：放个人 GitHub 仓库，README 就写这份。面试时给链接，或者直接 `bash run-all.sh` 跑给对方看。
+
+---
+
+## License
+
+[MIT](./LICENSE) © lineezhang
